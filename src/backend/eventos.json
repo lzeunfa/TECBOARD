@@ -1,0 +1,68 @@
+{
+  "eventos": [
+    {
+      "id": "1",
+      "capa": "https://raw.githubusercontent.com/viniciosneves/tecboard-assets/refs/heads/main/imagem_1.png",
+      "tema": "front-end",
+      "data": "13/03/2026",
+      "titulo": "Mulheres no front"
+    },
+    {
+      "id": "2",
+      "capa": "https://raw.githubusercontent.com/viniciosneves/tecboard-assets/refs/heads/main/imagem_2.png",
+      "tema": "cloud",
+      "data": "15/03/2026",
+      "titulo": "Cloud events"
+    },
+    {
+      "id": "6aff",
+      "capa": "https://raw.githubusercontent.com/viniciosneves/tecboard-assets/refs/heads/main/imagem_4.png",
+      "tema": "inteligência artificial",
+      "data": "11/03/2026",
+      "titulo": "Teste"
+    },
+    {
+      "id": "9e65",
+      "capa": "https://raw.githubusercontent.com/viniciosneves/tecboard-assets/refs/heads/main/imagem_5.png",
+      "tema": "back-end",
+      "data": "02/03/2026",
+      "titulo": "Back no depósito"
+    },
+    {
+      "id": "072f",
+      "capa": "https://raw.githubusercontent.com/viniciosneves/tecboard-assets/refs/heads/main/imagem_6.png",
+      "tema": "devops",
+      "data": "10/03/2026",
+      "titulo": "Dev OpsErrei"
+    },
+    {
+      "id": "6fc9",
+      "capa": "https://raw.githubusercontent.com/viniciosneves/tecboard-assets/refs/heads/main/imagem_10.png",
+      "tema": "front-end",
+      "data": "16/03/2026",
+      "titulo": "DevFest Brasilia"
+    },
+    {
+      "id": "a399",
+      "capa": "https://raw.githubusercontent.com/viniciosneves/tecboard-assets/refs/heads/main/imagem_12.png",
+      "tema": "data science",
+      "data": "25/03/2026",
+      "titulo": "Data science summit"
+    },
+    {
+      "id": "dc92",
+      "capa": "https://raw.githubusercontent.com/viniciosneves/tecboard-assets/refs/heads/main/imagem_14.png",
+      "tema": "devops",
+      "data": "17/03/2026",
+      "titulo": "Teste ambiente  dev"
+    },
+    {
+      "id": "87e6",
+      "capa": "https://raw.githubusercontent.com/viniciosneves/tecboard-assets/refs/heads/main/imagem_9.png",
+      "tema": "inteligência artificial",
+      "data": "19/03/2026",
+      "titulo": "Teste producao"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
